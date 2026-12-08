@@ -1,11 +1,11 @@
 {
-  "version": "0.2.3",
+  "version": "0.2.4",
   "date": "2026-12-08",
-  "notes": "Quick Search (Alt+J): fixes imports that froze on Premiere's Import Files window. The Quick SFX panel now pauses its background timeline checks while a sound is being inserted.",
-  "notesAr": "البحث السريع (Alt+J): إصلاح الاستيراد اللي كان بيعلق على نافذة Import Files في بريمير. لوحة Quick SFX بقت توقف متابعة التايملاين في الخلفية أثناء إدراج الصوت.",
+  "notes": "Drag and drop: fixes dragging sounds from Quick SFX into Premiere on macOS (drags no longer limit the drop operation).",
+  "notesAr": "السحب والإفلات: إصلاح سحب الأصوات من Quick SFX لبريمير على الماك.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.3.zxp",
-    "sha256": "354d58e6fa6087cc198718e05dbe7294ac807e7259ced9399f0360f64a04f958",
-    "size": 307138
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.4.zxp",
+    "sha256": "cc3fe72cb2c66a1b2e5ed1ee13da4953428d95330d1c9b9b9bf9be02e0bb3b25",
+    "size": 307266
   }
 }
