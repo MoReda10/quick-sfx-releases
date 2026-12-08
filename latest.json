@@ -1,11 +1,11 @@
 {
-  "version": "0.2.4",
+  "version": "0.2.5",
   "date": "2026-12-08",
-  "notes": "Drag and drop: fixes dragging sounds from Quick SFX into Premiere on macOS (drags no longer limit the drop operation).",
-  "notesAr": "السحب والإفلات: إصلاح سحب الأصوات من Quick SFX لبريمير على الماك.",
+  "notes": "Customize > Updates: when an update is available, an Update button now appears right there (hidden when there is none). Includes the macOS drag-and-drop fix from 0.2.4.",
+  "notesAr": "التخصيص > التحديثات: لما يكون في تحديث، زرار تحديث بيظهر هناك مباشرة (ومبيظهرش لو مفيش). وفيه كمان إصلاح السحب على الماك من 0.2.4.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.4.zxp",
-    "sha256": "cc3fe72cb2c66a1b2e5ed1ee13da4953428d95330d1c9b9b9bf9be02e0bb3b25",
-    "size": 307266
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.5.zxp",
+    "sha256": "e6842b3726b6d578072a2979ccc579c817993a04fbbb08c58afb4ccdcdf554db",
+    "size": 307483
   }
 }
