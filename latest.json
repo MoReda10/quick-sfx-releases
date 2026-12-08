@@ -1,11 +1,11 @@
 {
-  "version": "0.2.5",
+  "version": "0.2.6",
   "date": "2026-12-08",
-  "notes": "Customize > Updates: when an update is available, an Update button now appears right there (hidden when there is none). Includes the macOS drag-and-drop fix from 0.2.4.",
-  "notesAr": "التخصيص > التحديثات: لما يكون في تحديث، زرار تحديث بيظهر هناك مباشرة (ومبيظهرش لو مفيش). وفيه كمان إصلاح السحب على الماك من 0.2.4.",
+  "notes": "macOS: the Option+J Quick Search shortcut now finds Premiere Pro more reliably. If it still does nothing, open Customize > Quick Sound Search and send us the status line.",
+  "notesAr": "ماك: اختصار Option+J للبحث السريع بقى يلاقي بريمير بشكل أدق. لو لسه مش شغال، افتح Customize > Quick Sound Search وابعت لنا سطر الحالة.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.5.zxp",
-    "sha256": "e6842b3726b6d578072a2979ccc579c817993a04fbbb08c58afb4ccdcdf554db",
-    "size": 307483
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.6.zxp",
+    "sha256": "3252fa8fc82d4ec88baf129fab6d02955bbf755774607395460970ff55ef00d4",
+    "size": 324866
   }
 }
