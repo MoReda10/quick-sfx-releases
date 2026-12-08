@@ -1,0 +1,11 @@
+{
+  "version": "0.2.1",
+  "date": "2026-12-08",
+  "notes": "In-panel updates: Quick SFX now tells you when a new version is ready and installs it for you.",
+  "notesAr": "التحديثات داخل اللوحة: Quick SFX يبلغك بوجود إصدار جديد ويثبته لك.",
+  "zxp": {
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.1.zxp",
+    "sha256": "264691cafa04c6075dd6f6a7d197a708f612af3074350f04735e755bfa9bc461",
+    "size": 306376
+  }
+}
