@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "date": "2026-12-08",
-  "notes": "In-panel updates: Quick SFX now tells you when a new version is ready and installs it for you.",
-  "notesAr": "التحديثات داخل اللوحة: Quick SFX يبلغك بوجود إصدار جديد ويثبته لك.",
+  "notes": "Quick Search (Alt+J): Premiere is brought to the front before importing a sound, so the import no longer gets stuck. If Premiere's importer is already stuck, the message now says to restart Premiere.",
+  "notesAr": "البحث السريع (Alt+J): بريمير بيتجاب للمقدمة قبل استيراد الصوت عشان الاستيراد ما يعلقش. ولو مستورد بريمير عالق أصلاً، الرسالة دلوقتي بتقولك تعيد تشغيل بريمير.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.1.zxp",
-    "sha256": "264691cafa04c6075dd6f6a7d197a708f612af3074350f04735e755bfa9bc461",
-    "size": 306376
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.2.zxp",
+    "sha256": "ffc43cb0ecfe63f94e5bfc28e43f162544c02d82530e137aa996352105538e4f",
+    "size": 306695
   }
 }
