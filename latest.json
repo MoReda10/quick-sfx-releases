@@ -1,11 +1,11 @@
 {
-  "version": "0.2.10",
+  "version": "0.2.11",
   "date": "2026-12-09",
-  "notes": "Fixes updates that stayed on 'close Premiere Pro and open it again': reopening Premiere too quickly no longer blocks the update. New Restart now button closes Premiere, installs the update and opens your project again.",
-  "notesAr": "إصلاح التحديث الذي كان يبقى على رسالة «أغلق Premiere Pro وافتحه مرة أخرى»: فتح Premiere بسرعة لم يعد يوقف التحديث. زر جديد «إعادة التشغيل الآن» يغلق Premiere ويثبّت التحديث ثم يفتح مشروعك مرة أخرى.",
+  "notes": "Narrow panels: the waveform now sits under the sound name inside each card instead of disappearing. The sidebar turns into icons a little earlier so cards keep more room.",
+  "notesAr": "في اللوحات الضيقة: الويفورم بقى يظهر تحت اسم الصوت جوه الكارت بدل ما يختفي. والشريط الجانبي بيتحول لأيقونات بدري شوية علشان الكروت تاخد مساحة أكبر.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.10.zxp",
-    "sha256": "cd28bbb69492bb8013b3144ad31ca9b6fa2f1efb8fd49f832f39e03c72f6bb00",
-    "size": 353761
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.11.zxp",
+    "sha256": "6a315d02623cdd3b6be7bbc29b302cc0ab314c1e0d63c4324ad35c161eac9295",
+    "size": 354176
   }
 }
