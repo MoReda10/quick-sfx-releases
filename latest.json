@@ -1,11 +1,11 @@
 {
-  "version": "0.2.11",
+  "version": "0.2.12",
   "date": "2026-12-09",
-  "notes": "Narrow panels: the waveform now sits under the sound name inside each card instead of disappearing. The sidebar turns into icons a little earlier so cards keep more room.",
-  "notesAr": "في اللوحات الضيقة: الويفورم بقى يظهر تحت اسم الصوت جوه الكارت بدل ما يختفي. والشريط الجانبي بيتحول لأيقونات بدري شوية علشان الكروت تاخد مساحة أكبر.",
+  "notes": "Compact sound rows: each row is 15% smaller so more sounds fit on screen, and the category icon beside each sound is gone for a cleaner list.",
+  "notesAr": "صفوف الأصوات بقت أصغر 15% علشان يظهر عدد أكبر من الأصوات في الشاشة، والأيقونة اللي جنب كل صوت اتشالت علشان القائمة تبقى أنضف.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.11.zxp",
-    "sha256": "6a315d02623cdd3b6be7bbc29b302cc0ab314c1e0d63c4324ad35c161eac9295",
-    "size": 354176
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.12.zxp",
+    "sha256": "536d99b29058d7e2c7577f22f4acf07a39b73757230cdebf2167fefdfe8a0674",
+    "size": 354242
   }
 }
