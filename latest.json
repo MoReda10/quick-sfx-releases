@@ -1,11 +1,11 @@
 {
-  "version": "0.2.6",
-  "date": "2026-12-08",
-  "notes": "macOS: the Option+J Quick Search shortcut now finds Premiere Pro more reliably. If it still does nothing, open Customize > Quick Sound Search and send us the status line.",
-  "notesAr": "ماك: اختصار Option+J للبحث السريع بقى يلاقي بريمير بشكل أدق. لو لسه مش شغال، افتح Customize > Quick Sound Search وابعت لنا سطر الحالة.",
+  "version": "0.2.7",
+  "date": "2026-12-09",
+  "notes": "New look: sidebar with All sounds, Favorites (heart), Recently used (clock) and categories with icons; card rows with a small waveform for sounds you already opened; Track buttons instead of the dropdown.",
+  "notesAr": "شكل جديد: قائمة جانبية فيها كل الأصوات والمفضلة (قلب) والمستخدمة مؤخرًا (ساعة) والتصنيفات بأيقونات، وصفوف على شكل كروت فيها موجة صغيرة للأصوات اللي فتحتها قبل كده، وأزرار للتراك بدل القائمة.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.6.zxp",
-    "sha256": "3252fa8fc82d4ec88baf129fab6d02955bbf755774607395460970ff55ef00d4",
-    "size": 324866
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.7.zxp",
+    "sha256": "70d312abe51ff22ccbedf2438bba814ff1ff9bf619c3ae37dcfc83b5feee0893",
+    "size": 329160
   }
 }
