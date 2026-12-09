@@ -1,11 +1,11 @@
 {
-  "version": "0.2.9",
+  "version": "0.2.10",
   "date": "2026-12-09",
-  "notes": "Smoother library view: the waveform and tools panels appear only while a sound is selected, with a gentle animation; the library uses the whole height otherwise. Every row now shows its real waveform (generated in the background). The import is more robust: no background Premiere calls while a sound is being added, and a clear message if Premiere's importer is slow or stuck.",
-  "notesAr": "واجهة أنظف: لوحة الموجة الصوتية والأدوات بتظهر بس لما تختار صوت، بحركة ناعمة، وباقي الوقت المكتبة بتاخد الطول كله. كل صوت في القائمة بيعرض الموجة الحقيقية بتاعته (بتتولد في الخلفية). الإضافة للتايملاين بقت أثبت: مفيش أوامر في الخلفية لـ Premiere وقت الإضافة، ورسالة واضحة لو الاستيراد في Premiere بطيء أو واقف.",
+  "notes": "Fixes updates that stayed on 'close Premiere Pro and open it again': reopening Premiere too quickly no longer blocks the update. New Restart now button closes Premiere, installs the update and opens your project again.",
+  "notesAr": "إصلاح التحديث الذي كان يبقى على رسالة «أغلق Premiere Pro وافتحه مرة أخرى»: فتح Premiere بسرعة لم يعد يوقف التحديث. زر جديد «إعادة التشغيل الآن» يغلق Premiere ويثبّت التحديث ثم يفتح مشروعك مرة أخرى.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.9.zxp",
-    "sha256": "c321410b4382b47b140365cdc4335f91bb12770074a9f0c6efd29c10bc88a60c",
-    "size": 349840
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.10.zxp",
+    "sha256": "cd28bbb69492bb8013b3144ad31ca9b6fa2f1efb8fd49f832f39e03c72f6bb00",
+    "size": 353761
   }
 }
