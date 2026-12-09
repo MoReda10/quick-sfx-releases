@@ -1,11 +1,11 @@
 {
-  "version": "0.2.8",
+  "version": "0.2.9",
   "date": "2026-12-09",
-  "notes": "New premium look: calmer dark surfaces with red only as an accent, cleaner sound cards with sharper waveforms, a compact player, matching Track and Smart Parts buttons, and a subtle ambient light that pauses when the panel is hidden. Everything works as before.",
-  "notesAr": "شكل جديد أنظف: خلفية داكنة هادئة والأحمر للتمييز بس، كروت أصوات أوضح بموجات أدق، مشغّل مضغوط، أزرار المسار والأجزاء الذكية بنفس الشكل، وإضاءة خلفية هادئة بتقف لما البانل يتخفى. كل الوظائف زي ما هي.",
+  "notes": "Smoother library view: the waveform and tools panels appear only while a sound is selected, with a gentle animation; the library uses the whole height otherwise. Every row now shows its real waveform (generated in the background). The import is more robust: no background Premiere calls while a sound is being added, and a clear message if Premiere's importer is slow or stuck.",
+  "notesAr": "واجهة أنظف: لوحة الموجة الصوتية والأدوات بتظهر بس لما تختار صوت، بحركة ناعمة، وباقي الوقت المكتبة بتاخد الطول كله. كل صوت في القائمة بيعرض الموجة الحقيقية بتاعته (بتتولد في الخلفية). الإضافة للتايملاين بقت أثبت: مفيش أوامر في الخلفية لـ Premiere وقت الإضافة، ورسالة واضحة لو الاستيراد في Premiere بطيء أو واقف.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.8.zxp",
-    "sha256": "b57c0d654ffae76688b3b0c6c759ac12ee2039e18210afa54d5ec1a24313df69",
-    "size": 331814
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.9.zxp",
+    "sha256": "c321410b4382b47b140365cdc4335f91bb12770074a9f0c6efd29c10bc88a60c",
+    "size": 349840
   }
 }
