@@ -1,11 +1,11 @@
 {
-  "version": "0.2.7",
+  "version": "0.2.8",
   "date": "2026-12-09",
-  "notes": "New look: sidebar with All sounds, Favorites (heart), Recently used (clock) and categories with icons; card rows with a small waveform for sounds you already opened; Track buttons instead of the dropdown.",
-  "notesAr": "شكل جديد: قائمة جانبية فيها كل الأصوات والمفضلة (قلب) والمستخدمة مؤخرًا (ساعة) والتصنيفات بأيقونات، وصفوف على شكل كروت فيها موجة صغيرة للأصوات اللي فتحتها قبل كده، وأزرار للتراك بدل القائمة.",
+  "notes": "New premium look: calmer dark surfaces with red only as an accent, cleaner sound cards with sharper waveforms, a compact player, matching Track and Smart Parts buttons, and a subtle ambient light that pauses when the panel is hidden. Everything works as before.",
+  "notesAr": "شكل جديد أنظف: خلفية داكنة هادئة والأحمر للتمييز بس، كروت أصوات أوضح بموجات أدق، مشغّل مضغوط، أزرار المسار والأجزاء الذكية بنفس الشكل، وإضاءة خلفية هادئة بتقف لما البانل يتخفى. كل الوظائف زي ما هي.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.7.zxp",
-    "sha256": "70d312abe51ff22ccbedf2438bba814ff1ff9bf619c3ae37dcfc83b5feee0893",
-    "size": 329160
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.8.zxp",
+    "sha256": "b57c0d654ffae76688b3b0c6c759ac12ee2039e18210afa54d5ec1a24313df69",
+    "size": 331814
   }
 }
