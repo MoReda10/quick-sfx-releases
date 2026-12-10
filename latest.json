@@ -1,11 +1,11 @@
 {
-  "version": "0.2.14",
+  "version": "0.2.15",
   "date": "2026-12-10",
-  "notes": "Cleaner, more compact player at the bottom: In / name / Out over the waveform, one row of controls, neater Smart Parts and Track buttons. New settings icon. The sidebar now scrolls in very short panels.",
-  "notesAr": "مشغّل أنظف وأصغر في الأسفل: In والاسم وOut فوق الموجة، وصف واحد للتحكم، وأزرار أرتب للأجزاء الذكية والمسار. أيقونة إعدادات جديدة. والشريط الجانبي يتحرك بالتمرير في اللوحات القصيرة جدًا.",
+  "notes": "Smaller bottom section: the sound list gets much more room. New waveform with bars and white In/Out markers, cleaner buttons.",
+  "notesAr": "القسم السفلي أصغر بكثير فتأخذ قائمة الأصوات مساحة أكبر. شكل جديد للموجة الصوتية بأعمدة وعلامات In/Out بيضاء، وأزرار أنظف.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.14.zxp",
-    "sha256": "d2c598e6f616a966e941b9a4e975933d43dd5e58c397d00c31b2a471eea16f8a",
-    "size": 359379
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.15.zxp",
+    "sha256": "0bb4d570276dd217e456895fa4c5237a3698f00f3b862e557441e572b7f626f4",
+    "size": 360064
   }
 }
