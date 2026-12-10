@@ -1,11 +1,11 @@
 {
-  "version": "0.2.12",
-  "date": "2026-12-09",
-  "notes": "Compact sound rows: each row is 15% smaller so more sounds fit on screen, and the category icon beside each sound is gone for a cleaner list.",
-  "notesAr": "صفوف الأصوات بقت أصغر 15% علشان يظهر عدد أكبر من الأصوات في الشاشة، والأيقونة اللي جنب كل صوت اتشالت علشان القائمة تبقى أنضف.",
+  "version": "0.2.13",
+  "date": "2026-12-10",
+  "notes": "Fixes the sidebar category icons appearing squeezed together on some computers.",
+  "notesAr": "إصلاح أيقونات التصنيفات في الشريط الجانبي اللي كانت بتظهر مضغوطة على بعض الأجهزة.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.12.zxp",
-    "sha256": "536d99b29058d7e2c7577f22f4acf07a39b73757230cdebf2167fefdfe8a0674",
-    "size": 354242
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.13.zxp",
+    "sha256": "b6f0d997603b2cb7d1a5e54bae5ffd5b351c62f5a3cb04b0bcf70a66f1ff446f",
+    "size": 358801
   }
 }
