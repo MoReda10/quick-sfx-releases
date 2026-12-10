@@ -1,11 +1,11 @@
 {
-  "version": "0.2.15",
+  "version": "0.2.16",
   "date": "2026-12-10",
-  "notes": "Smaller bottom section: the sound list gets much more room. New waveform with bars and white In/Out markers, cleaner buttons.",
-  "notesAr": "القسم السفلي أصغر بكثير فتأخذ قائمة الأصوات مساحة أكبر. شكل جديد للموجة الصوتية بأعمدة وعلامات In/Out بيضاء، وأزرار أنظف.",
+  "notes": "The bottom waveform section is now hidden by default (turn it on in Customize > View > Waveform active). Bigger play button on each row and slightly shorter rows. Clicking the category you are already in jumps to its first sound.",
+  "notesAr": "قسم الموجة الصوتية في الأسفل أصبح مخفيًا افتراضيًا (فعّله من التخصيص > العرض > تفعيل الموجة الصوتية). زر تشغيل أكبر في كل صف وصفوف أقصر قليلًا. الضغط مرة ثانية على الفئة المفتوحة ينقلك إلى أول صوت فيها.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.15.zxp",
-    "sha256": "0bb4d570276dd217e456895fa4c5237a3698f00f3b862e557441e572b7f626f4",
-    "size": 360064
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.16.zxp",
+    "sha256": "e769941f00db40147f6580e3dd697d229716912cd2a7d7b7d110c1937576e44a",
+    "size": 360827
   }
 }
