@@ -1,11 +1,11 @@
 {
-  "version": "0.2.18",
+  "version": "0.2.19",
   "date": "2026-12-25",
-  "notes": "New Categorizing button on every sound: move one or several sounds to any category, or create a new one. Double-click a sound to add it to the timeline. Opening another category now starts at its first sound. This version asks for your email and license key once after the update.",
-  "notesAr": "زر تصنيف جديد على كل صوت: انقل صوتًا أو عدة أصوات إلى أي فئة أو أنشئ فئة جديدة. انقر مرتين على الصوت لإضافته إلى الخط الزمني. فتح فئة أخرى يبدأ الآن من أول صوت فيها. يطلب هذا الإصدار بريدك الإلكتروني ومفتاح الترخيص مرة واحدة بعد التحديث.",
+  "notes": "New on Windows: when the timeline is zoomed out, a small red handle appears on the selected sound so you can move it without stretching it. You can turn it off in Customize > Timeline. Moving a sound past another sound or to another track uses Premiere's own Cut and Paste, so it replaces what you had copied. Lighter on Premiere while the panel is open. If you have not activated yet, this version asks for your email and license key once.",
+  "notesAr": "جديد على ويندوز: عند تصغير الخط الزمني يظهر مقبض أحمر صغير على الصوت المحدد لتحريكه دون تمديده. يمكنك إيقافه من تخصيص > الخط الزمني. نقل الصوت خلف صوت آخر أو إلى مسار آخر يستخدم القص واللصق في Premiere، فيحل محل ما كنت قد نسخته. البرنامج أخف على Premiere أثناء فتح اللوحة. إذا لم تكن قد فعّلت البرنامج بعد، يطلب هذا الإصدار بريدك الإلكتروني ومفتاح الترخيص مرة واحدة.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.18.zxp",
-    "sha256": "2b16bf187911cb0499d59e8a3d31b04ba94df54e699b36809d055e96bf62243e",
-    "size": 377086
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.19.zxp",
+    "sha256": "cb81546552fa7d33bdb53146520ef63b4b6b15bd232fdf1621ad0918fa116dee",
+    "size": 426101
   }
 }
