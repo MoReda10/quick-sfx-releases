@@ -1,11 +1,11 @@
 {
-  "version": "0.2.19",
+  "version": "0.2.20",
   "date": "2026-12-25",
-  "notes": "New on Windows: when the timeline is zoomed out, a small red handle appears on the selected sound so you can move it without stretching it. You can turn it off in Customize > Timeline. Moving a sound past another sound or to another track uses Premiere's own Cut and Paste, so it replaces what you had copied. Lighter on Premiere while the panel is open. If you have not activated yet, this version asks for your email and license key once.",
-  "notesAr": "جديد على ويندوز: عند تصغير الخط الزمني يظهر مقبض أحمر صغير على الصوت المحدد لتحريكه دون تمديده. يمكنك إيقافه من تخصيص > الخط الزمني. نقل الصوت خلف صوت آخر أو إلى مسار آخر يستخدم القص واللصق في Premiere، فيحل محل ما كنت قد نسخته. البرنامج أخف على Premiere أثناء فتح اللوحة. إذا لم تكن قد فعّلت البرنامج بعد، يطلب هذا الإصدار بريدك الإلكتروني ومفتاح الترخيص مرة واحدة.",
+  "notes": "Important fix: after moving a sound with the red handle, Ctrl+Z could also undo your earlier steps, in the worst case the whole timeline. Undo now takes back only the move itself. Please update if you use version 0.2.19 on Windows.",
+  "notesAr": "إصلاح مهم: بعد نقل صوت بالمقبض الأحمر كان Ctrl+Z قد يتراجع أيضًا عن خطواتك السابقة، وفي أسوأ الحالات عن الخط الزمني كله. الآن يتراجع عن النقل فقط. يُرجى التحديث إذا كنت تستخدم الإصدار 0.2.19 على ويندوز.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.19.zxp",
-    "sha256": "cb81546552fa7d33bdb53146520ef63b4b6b15bd232fdf1621ad0918fa116dee",
-    "size": 426101
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.20.zxp",
+    "sha256": "d4f0b3c35d13934468d0c309380f73d97e7e5ee23dfd0a4fc0fe6d6332da4d9c",
+    "size": 425721
   }
 }
