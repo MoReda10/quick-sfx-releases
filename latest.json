@@ -1,11 +1,11 @@
 {
-  "version": "0.2.21",
+  "version": "0.2.22",
   "date": "2026-12-26",
-  "notes": "Fixes: Ctrl+Z now takes back every move made with the red handle, also small ones (before, it could bring back a sound you had deleted, and the moved sound stayed where it was). The handle no longer gets stuck after several undos. Clicking a category in Favorites or Recently used opens All sounds.",
-  "notesAr": "إصلاحات: Ctrl+Z يتراجع الآن عن كل نقلة بالمقبض الأحمر، حتى الصغيرة منها (كان قد يُعيد صوتًا محذوفًا ويبقى الصوت المنقول في مكانه). لم يعد المقبض يتوقف بعد عدة مرات من التراجع. الضغط على تصنيف من المفضلة أو المستخدمة مؤخرًا يفتح كل الأصوات.",
+  "notes": "New look for the settings: a clear glass panel with cards, bigger switches and a close button. The red move handle on the timeline has been removed.",
+  "notesAr": "شكل جديد للإعدادات: لوحة زجاجية واضحة ببطاقات ومفاتيح أكبر وزر إغلاق. وأُزيل المقبض الأحمر من التايم لاين.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.21.zxp",
-    "sha256": "79fba2dd549fc7ce330d0633e136cfbc814bfc58aedf9152c5588677e8fe3435",
-    "size": 426943
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.22.zxp",
+    "sha256": "54ec4ef74af3415309c818aff7b32fc4a8932331c49bbb78d139b6806db25b9c",
+    "size": 378535
   }
 }
