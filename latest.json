@@ -1,11 +1,11 @@
 {
-  "version": "0.2.22",
+  "version": "0.2.23",
   "date": "2026-12-26",
-  "notes": "New look for the settings: a clear glass panel with cards, bigger switches and a close button. The red move handle on the timeline has been removed.",
-  "notesAr": "شكل جديد للإعدادات: لوحة زجاجية واضحة ببطاقات ومفاتيح أكبر وزر إغلاق. وأُزيل المقبض الأحمر من التايم لاين.",
+  "notes": "Click a category to open it, click it again to go back to All categories.",
+  "notesAr": "اضغط على التصنيف لفتحه، واضغط عليه مرة ثانية للرجوع إلى كل التصنيفات.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.22.zxp",
-    "sha256": "54ec4ef74af3415309c818aff7b32fc4a8932331c49bbb78d139b6806db25b9c",
-    "size": 378535
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.23.zxp",
+    "sha256": "f053fff997a9933e10d8a53b9ca905b793825cd8c82ae3283a38dac2d832556b",
+    "size": 378583
   }
 }
