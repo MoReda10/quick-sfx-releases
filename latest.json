@@ -1,11 +1,11 @@
 {
-  "version": "0.2.23",
-  "date": "2026-12-26",
-  "notes": "Click a category to open it, click it again to go back to All categories.",
-  "notesAr": "اضغط على التصنيف لفتحه، واضغط عليه مرة ثانية للرجوع إلى كل التصنيفات.",
+  "version": "0.2.24",
+  "date": "2026-12-30",
+  "notes": "A quick tour for new users: it lights up the panel step by step, in English or Arabic. Already using Quick SFX? Open it any time from Settings > Quick tour.",
+  "notesAr": "جولة سريعة لأي حد بيفتح البلجن أول مرة: بتنوّرله كل حاجة في البانل خطوة بخطوة، بالعربي أو الإنجليزي. لو بتستخدم Quick SFX من قبل كده، هتلاقيها في الإعدادات > جولة سريعة.",
   "zxp": {
-    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.23.zxp",
-    "sha256": "f053fff997a9933e10d8a53b9ca905b793825cd8c82ae3283a38dac2d832556b",
-    "size": 378583
+    "url": "https://raw.githubusercontent.com/MoReda10/quick-sfx-releases/main/releases/QuickSFX-0.2.24.zxp",
+    "sha256": "6e7bee306df4ff671cbc3d6edcd4b17b2194d31533cf641a4ec2ad7bde9d8740",
+    "size": 385809
   }
 }
